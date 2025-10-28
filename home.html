@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  <script src="todo.js" defer></script>
+  <title>Styled To-Do List</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background-color: #f0f4f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .todo-container {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 350px;
+    }
+    h2 {
+      text-align: center;
+    }
+    .input-area {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 15px;
+    }
+    input {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    button {
+      padding: 10px 15px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px;
+      border-bottom: 1px solid #eee;
+    }
+    li.done span {
+      text-decoration: line-through;
+      color: gray;
+    }
+    .taskd {
+      margin  : 20px;
+      padding: 10px;
+      background-color:#eeeded;
+      border-radius: 6px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 350px;
+
+    }
+  </style>
+</head>
+<body>
+  <div class="todo-container">
+    <h2>📋 My To-Do List</h2>
+    <div class="input-area">
+      <input type="text" id="taskInput" placeholder="Add a new task...">
+      <button type="button" id="addBtn">+</button>
+    </div>
+    <ul id="taskList"></ul>
+    <button type="button" id="clearBtn">Clear Completed</button>
+    <button type="button" id="deleteAllBtn">Delete All</button>
+  </div>
+  <div id="taskdetails" class="taskd">
+    <h2>Task Details</h2>
+    <p id="taskInfo">Select a task to see details here.</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
